@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYUSH SCHEDULER | Professional Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Ayush's Task SCHEDULER</div>
+        <a href="#register-dialog" class="nav-link" id="nav-register-btn">REGISTER</a>
+    </nav>
+
+    <main class="hero-section">
+        <section class="hero-content">
+            <h1>HELLO! BOOK FROM HERE 😁</h1>
+            <p>Don't worry just fill it up, Leave your personal data to us😈.</p>
+            <button id="register-btn" class="cta-button">CREATE ACCOUNT</button>
+        </section>
+    </main>
+
+    <dialog id="registration-dialog">
+        <div class="dialog-header">
+            <h2>ACCESS REQUIRED</h2>
+            <button class="close-btn" id="close-btn">&times;</button>
+        </div>
+        
+        <form id="registration-form" class="form-grid">
+            
+            <label for="name">Your full name?</label>
+            <input type="text" id="name" name="name" placeholder="EX:-KUNG FU WARRIOR" required>
+
+            <label for="email">EMAIL ADDRESS[personal one please XD] </label>
+            <input type="email" id="email" name="email" placeholder="www.moneytoon.com" required>
+
+            <label for="password">PASSWORD (MIN 8 CHARACTERS) </label>
+            <input type="password" id="password" name="password" minlength="8" required>
+            
+            <div class="form-actions">
+                <button type="submit" class="submit-btn">LET'S GOOO</button>
+            </div>
+            
+            <p id="message-area" class="feedback-message"></p>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
